@@ -1,5 +1,7 @@
 # Simulator CAT BKN SKD CPNS 2026
 
+![Poster Open Source Simulator CAT BKN SKD CPNS 2026](./public/og-poster.jpg)
+
 ![Next.js](https://img.shields.io/badge/Next.js-15-0F172A?style=flat-square&logo=next.js)
 ![React](https://img.shields.io/badge/React-19-102A54?style=flat-square&logo=react)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-1D4ED8?style=flat-square&logo=typescript)
@@ -140,8 +142,9 @@ Berdasarkan **Keputusan Menteri PANRB Nomor 674 Tahun 2026**:
 │       ├── scoring.ts              # Mesin perhitungan nilai, filter Error Log, & generator .txt
 │       └── promptTemplate.ts       # Snipet prompt konversi AI & kerangka template JSON
 └── public/
+    ├── og-poster.jpg                            # OpenGraph & Twitter social preview poster
     └── assets/aistudio/
-        └── try_out_skd_01_2b0fc820.json   # Paket soal try out bawaan
+        └── try_out_skd_01_2b0fc820.json         # Paket soal try out bawaan
 ```
 
 ---
