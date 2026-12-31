@@ -1,0 +1,6 @@
+{
+  "name": "Simulator CAT BKN SKD CPNS 2026",
+  "description": "Aplikasi web simulator ujian CAT BKN SKD CPNS 2026 (TWK, TIU, TKP) berbasis paket soal JSON dinamis sesuai KepmenPANRB 674/2026 dengan auto-save localStorage dan Error Log pembahasan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
